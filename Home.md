@@ -15,5 +15,4 @@ Welcome to the Wiki for the **Garage Studio Manager - Kiewit Hall Project**! Thi
 - [Source Repository: UNL Reservations](https://github.com/unl/reservations)
 # Redirect
 
-[Go to the Main Home Page for Garage Studio Manager - Kiewit Hall Project](https://github.com/cseseniordesign/GarageStudioManager/wiki)
 
